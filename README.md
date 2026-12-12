@@ -110,4 +110,4 @@ cargo clippy --all-targets -- -D warnings
 
 ## Licença
 
-[MIT](LICENSE) © Cayo JCS Cortes
+[MIT](LICENSE) © Cayo José César Santos Cortes

@@ -3,7 +3,7 @@ name = "pcdiag"
 version = "0.1.0"
 edition = "2024"
 description = "Diagnóstico rápido de computadores para assistência técnica"
-authors = ["Cayo JCS Cortes <cayojosecesar@gmail.com>"]
+authors = ["Cayo José César Santos Cortes <cayojosecesar@gmail.com>"]
 license = "MIT"
 repository = "https://github.com/Sparrowcide05-cay/pcdiag"
 
