@@ -1,0 +1,14 @@
+[package]
+name = "pcdiag"
+version = "0.1.0"
+edition = "2024"
+description = "Diagnóstico rápido de computadores para assistência técnica"
+authors = ["Cayo JCS Cortes <cayojosecesar@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/Sparrowcide05-cay/pcdiag"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sysinfo = "0.40.5"
